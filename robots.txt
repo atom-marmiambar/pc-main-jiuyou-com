@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://atom-marmiambar.github.io/pc-main-jiuyou-com/sitemap.xml

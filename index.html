@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>九游 — 平台用途与功能说明</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: #f4f9fc;
+            color: #1e2b3a;
+            line-height: 1.65;
+            padding: 24px 16px;
+        }
+
+        .page {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 32px;
+            box-shadow: 0 12px 30px rgba(0, 40, 60, 0.08);
+            overflow: hidden;
+            padding: 1.6rem 1.8rem 2.2rem;
+        }
+
+        @media (min-width: 640px) {
+            body { padding: 40px 32px; }
+            .page { padding: 2.4rem 3rem 3rem; }
+        }
+
+        /* 蓝绿色主调 */
+        .accent {
+            color: #1c7f7c;
+        }
+
+        .bg-soft {
+            background: #eef7f5;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #d5efe5;
+            color: #0c5d5a;
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+            padding: 0.3rem 0.8rem;
+            border-radius: 40px;
+        }
+
+        h1 {
+            font-size: 1.9rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            line-height: 1.2;
+            margin-bottom: 0.5rem;
+        }
+
+        h1 span {
+            color: #1c7f7c;
+        }
+
+        .subhead {
+            font-size: 1.05rem;
+            color: #3c5560;
+            margin-bottom: 1.8rem;
+            max-width: 660px;
+        }
+
+        .hero {
+            margin-bottom: 2.4rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.4rem;
+            margin: 2rem 0 2.2rem;
+        }
+
+        @media (min-width: 600px) {
+            .grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .card {
+            background: #f8fcfc;
+            border-radius: 24px;
+            padding: 1.4rem 1.6rem;
+            box-shadow: 0 2px 6px rgba(28, 127, 124, 0.04);
+            border: 1px solid #dae9e7;
+            transition: box-shadow 0.15s;
+        }
+
+        .card:hover {
+            box-shadow: 0 4px 14px rgba(28, 127, 124, 0.08);
+        }
+
+        .card h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #135754;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .card p, .card li {
+            font-size: 0.95rem;
+            color: #2b4250;
+        }
+
+        .card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .card li {
+            padding: 0.2rem 0;
+            display: flex;
+            gap: 0.4rem;
+        }
+
+        .card li::before {
+            content: "▹";
+            color: #1c7f7c;
+            font-weight: 600;
+        }
+
+        .inline-link {
+            color: #1c7f7c;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(28, 127, 124, 0.3);
+            transition: border-color 0.15s;
+        }
+
+        .inline-link:hover {
+            border-bottom-color: #1c7f7c;
+        }
+
+        .scenario-box {
+            background: #e6f3f0;
+            border-radius: 24px;
+            padding: 1.5rem 1.6rem;
+            margin: 1.8rem 0;
+        }
+
+        .scenario-box h2 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #0f4f4c;
+            margin-bottom: 0.8rem;
+        }
+
+        .scenario-flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem 1.4rem;
+        }
+
+        .scenario-item {
+            background: white;
+            padding: 0.5rem 1.2rem;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            font-weight: 450;
+            color: #104f4c;
+            border: 1px solid #bbd9d3;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+        }
+
+        .faq-mini {
+            margin-top: 2rem;
+            border-top: 1px solid #d0e3df;
+            padding-top: 1.6rem;
+        }
+
+        .faq-mini details {
+            margin-bottom: 0.7rem;
+        }
+
+        .faq-mini summary {
+            font-weight: 500;
+            color: #1b5e5b;
+            cursor: pointer;
+            padding: 0.2rem 0;
+        }
+
+        .faq-mini details p {
+            margin: 0.3rem 0 0.5rem 0.6rem;
+            font-size: 0.92rem;
+            color: #2d4555;
+        }
+
+        .footnote {
+            margin-top: 2rem;
+            font-size: 0.85rem;
+            color: #4a6a6f;
+            padding: 0.8rem 0 0.2rem;
+            border-top: 1px solid #deece9;
+        }
+
+        .footnote a {
+            color: #1c7f7c;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+    <div class="hero">
+        <span class="badge">产品说明 · 用途摘要</span>
+        <h1><span>九游</span> 是什么 &mdash; 快速识别</h1>
+        <p class="subhead">
+            如果你第一次看到 <strong><a href="https://pc-main-jiuyou.com" class="inline-link">九游</a></strong> 这个名称，可能想先弄清楚它的用途。这里用平实的语言说明它的定位、适用场景和特点，帮你判断是否与自己的需求相关。
+        </p>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <h3>📌 核心摘要</h3>
+            <p>九游是一个面向特定服务场景的工具型平台，提供信息浏览、资源索引与轻量交互功能。它不涉及金融、医疗或敏感领域，主要服务于有明确信息或功能需求的用户。</p>
+        </div>
+        <div class="card">
+            <h3>✨ 亮点侧重</h3>
+            <ul>
+                <li>界面简洁，功能入口清晰</li>
+                <li>内容结构经过归类，减少无效跳转</li>
+                <li>响应式设计，手机与桌面均可流畅使用</li>
+                <li>持续更新，但节奏克制，不频繁打扰</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>🧭 使用建议</h3>
+            <p>建议先浏览主站 <a href="https://pc-main-jiuyou.com" class="inline-link">九游</a> 的导航区域，了解提供的板块分类。根据你的实际目的（查询信息、完成操作或了解服务）选择对应模块，通常无需注册即可使用多数功能。</p>
+        </div>
+        <div class="card">
+            <h3>🔐 可信但克制的说明</h3>
+            <p>九游不收集不必要的个人信息，不提供夸大承诺。网站内容基于可验证的公开信息构建，但不构成专业建议。若发现描述与自身体验不符，建议通过站内反馈渠道沟通。</p>
+        </div>
+    </div>
+
+    <div class="scenario-box">
+        <h2>📎 典型使用场景</h2>
+        <div class="scenario-flex">
+            <span class="scenario-item">快速查找分类资源</span>
+            <span class="scenario-item">阅读主题指南</span>
+            <span class="scenario-item">了解平台功能更新</span>
+            <span class="scenario-item">获取常见问题解答</span>
+            <span class="scenario-item">轻量交互（非交易）</span>
+            <span class="scenario-item">移动端便携访问</span>
+        </div>
+        <p style="margin-top: 1rem; font-size: 0.95rem; color: #1b4f4c;">
+            以上场景均基于 <a href="https://pc-main-jiuyou.com" class="inline-link">九游</a> 当前公开界面所支持的方向，不包含未上线或内测功能。
+        </p>
+    </div>
+
+    <div class="faq-mini">
+        <h2 style="font-size: 1.1rem; font-weight: 600; color: #135754; margin-bottom: 0.8rem;">❓ 常见疑问（FAQ 摘要）</h2>
+        <details>
+            <summary>九游需要付费吗？</summary>
+            <p>目前大部分内容和服务免费开放，部分进阶功能可能依据说明需要权限或条件，具体以页面标注为准。</p>
+        </details>
+        <details>
+            <summary>是否支持手机直接使用？</summary>
+            <p>支持。页面已做自适应布局，也建议在浏览器中直接添加书签，无需额外安装应用。</p>
+        </details>
+        <details>
+            <summary>信息更新频率如何？</summary>
+            <p>保持适度更新节奏，主要针对内容补充与问题修复，不进行无意义的频繁改动。</p>
+        </details>
+        <details>
+            <summary>如何确认网站的真实用途？</summary>
+            <p>最好的方式是亲自浏览 <a href="https://pc-main-jiuyou.com" class="inline-link">九游</a> 的首页和关于页面，通过功能介绍和实际界面自行判断。</p>
+        </details>
+    </div>
+
+    <div class="footnote">
+        <p>本页为独立说明页，旨在帮助用户快速理解 <a href="https://pc-main-jiuyou.com">九游</a> 的定位。内容基于公开信息整理，仅供参考。如有具体疑问，建议直接访问网站获取最新信息。</p>
+    </div>
+</div>
+</body>
+</html>
